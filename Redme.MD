@@ -1,6 +1,5 @@
-| Introduction to Top 100 codes |
+| Code | Description | Status |
 | --- | --- | --- |
-
 | T001 | Positive or Negative number | |
 | T002 | Even or Odd number | |
 | T003 | Sum of First N Natural numbers | |
@@ -139,5 +138,3 @@
 | T136 | Rotate matrix by 90° | |
 | T137 | Kth smallest element in row-column sorted matrix | |
 | T138 | Common elements in all rows | |
-| | | |
-
