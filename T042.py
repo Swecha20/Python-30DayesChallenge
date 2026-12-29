@@ -1,4 +1,4 @@
-#Power of a number
+#Power of a number using recursion
 
 import math
 

@@ -1,4 +1,4 @@
-#Largest/smallest element in array
+#Largest/smallest element in array using recursion
 
 def array(num):
     return max(num), min(num)

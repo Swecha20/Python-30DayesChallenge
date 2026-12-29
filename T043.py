@@ -1,4 +1,4 @@
-#Prime number
+#Prime number using recursion
 
 def prime(num):
     if num <= 1:
